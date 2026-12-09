@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T00:46:01Z",
-  "lastSuccessAt": "2026-12-09T00:46:01Z",
+  "generatedAt": "2026-12-09T12:44:24Z",
+  "lastSuccessAt": "2026-12-09T12:44:24Z",
   "refreshIntervalMinutes": 60,
   "sources": [
     {
@@ -9,37 +9,37 @@
       "name": "K-Startup",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
       "status": "ok",
-      "checkedAt": "2026-12-09T00:44:00Z",
+      "checkedAt": "2026-12-09T12:42:46Z",
       "itemCount": 45,
       "errorCount": 0,
-      "lastSuccessAt": "2026-12-09T00:46:01Z"
+      "lastSuccessAt": "2026-12-09T12:44:24Z"
     },
     {
       "id": "wevity",
       "name": "위비티",
       "url": "https://www.wevity.com/?c=find&s=1",
       "status": "ok",
-      "checkedAt": "2026-12-09T00:45:44Z",
-      "itemCount": 39,
+      "checkedAt": "2026-12-09T12:44:06Z",
+      "itemCount": 40,
       "errorCount": 0,
-      "lastSuccessAt": "2026-12-09T00:46:01Z"
+      "lastSuccessAt": "2026-12-09T12:44:24Z"
     },
     {
       "id": "thinkyou",
       "name": "씽유",
       "url": "https://thinkyou.co.kr/contest/",
       "status": "ok",
-      "checkedAt": "2026-12-09T00:45:50Z",
-      "itemCount": 128,
+      "checkedAt": "2026-12-09T12:44:12Z",
+      "itemCount": 131,
       "errorCount": 0,
-      "lastSuccessAt": "2026-12-09T00:46:01Z"
+      "lastSuccessAt": "2026-12-09T12:44:24Z"
     },
     {
       "id": "hola",
       "name": "Hola IT",
       "url": "https://holaworld.io/hola-it",
       "status": "partial",
-      "checkedAt": "2026-12-09T00:45:57Z",
+      "checkedAt": "2026-12-09T12:44:19Z",
       "itemCount": 60,
       "errorCount": 1,
       "error": "hackathon 목록 1: ValueError",
@@ -50,7 +50,7 @@
       "name": "DACON",
       "url": "https://dacon.io/competitions",
       "status": "error",
-      "checkedAt": "2026-12-09T00:45:59Z",
+      "checkedAt": "2026-12-09T12:44:21Z",
       "itemCount": 0,
       "errorCount": 1,
       "error": "목록: ValueError",
@@ -61,10 +61,10 @@
       "name": "국립중앙의료원",
       "url": "https://www.nmcpublicedu.or.kr/info.asp",
       "status": "ok",
-      "checkedAt": "2026-12-09T00:46:01Z",
+      "checkedAt": "2026-12-09T12:44:24Z",
       "itemCount": 1,
       "errorCount": 0,
-      "lastSuccessAt": "2026-12-09T00:46:01Z"
+      "lastSuccessAt": "2026-12-09T12:44:24Z"
     }
   ],
   "items": [
@@ -87,7 +87,7 @@
       "startDate": "2026-11-24",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-26T02:49:44Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T02:49:44Z",
       "status": "active"
     },
@@ -226,7 +226,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-07 ~ 2026-12-09",
       "firstSeenAt": "2026-11-11T10:51:48Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-11T10:51:48Z",
       "status": "active"
     },
@@ -250,7 +250,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-09",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -321,7 +321,7 @@
       "startDate": "2026-11-23",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-26T02:49:44Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T02:49:44Z",
       "status": "active"
     },
@@ -413,7 +413,7 @@
       "startDate": "2026-11-25",
       "publishedAt": "2026-11-27",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -436,7 +436,7 @@
       "startDate": "2026-11-25",
       "publishedAt": "2026-11-27",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -459,7 +459,7 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -483,7 +483,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-18 ~ 2026-12-10",
       "firstSeenAt": "2026-11-18T13:01:28Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-18T13:01:28Z",
       "status": "active"
     },
@@ -507,7 +507,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-13 ~ 2026-12-10",
       "firstSeenAt": "2026-11-23T07:41:15Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T07:41:15Z",
       "status": "active"
     },
@@ -531,7 +531,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-10",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -555,7 +555,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-26 ~ 2026-12-10",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -579,7 +579,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2026-12-10",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -603,7 +603,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-10",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -795,7 +795,7 @@
       "audience": "대학생",
       "applicationPeriod": "2026-12-08 ~ 2026-12-10",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -818,7 +818,7 @@
       "startDate": "2026-11-16",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-21T09:47:33Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-21T09:47:33Z",
       "status": "active"
     },
@@ -841,7 +841,7 @@
       "startDate": "2026-10-06",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-21T09:47:33Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-21T09:47:33Z",
       "status": "active"
     },
@@ -864,7 +864,7 @@
       "startDate": "2026-11-27",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-27T15:01:06Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T15:01:06Z",
       "status": "active"
     },
@@ -887,7 +887,7 @@
       "startDate": "2026-11-26",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-27T15:01:06Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T15:01:06Z",
       "status": "active"
     },
@@ -910,7 +910,7 @@
       "startDate": "2026-11-23",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -1002,7 +1002,7 @@
       "startDate": "2026-11-23",
       "publishedAt": "2026-11-25",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -1025,7 +1025,7 @@
       "startDate": "2026-11-26",
       "publishedAt": "2026-11-25",
       "firstSeenAt": "2026-11-26T02:49:44Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T02:49:44Z",
       "status": "active"
     },
@@ -1048,7 +1048,7 @@
       "startDate": "2026-11-30",
       "publishedAt": "2026-11-30",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -1071,7 +1071,7 @@
       "startDate": "2026-11-30",
       "publishedAt": "2026-11-30",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -1094,7 +1094,7 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-11-30",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -1117,7 +1117,7 @@
       "startDate": "2026-12-02",
       "publishedAt": "2026-12-03",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -1141,7 +1141,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-08-10 ~ 2026-12-11",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -1165,7 +1165,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-11 ~ 2026-12-11",
       "firstSeenAt": "2026-11-10T08:25:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-10T08:25:53Z",
       "status": "active"
     },
@@ -1189,7 +1189,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2026-12-11",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -1213,7 +1213,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-27 ~ 2026-12-11",
       "firstSeenAt": "2026-11-27T15:01:06Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T15:01:06Z",
       "status": "active"
     },
@@ -1237,7 +1237,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-30 ~ 2026-12-11",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -1261,7 +1261,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-01 ~ 2026-12-11",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -1285,7 +1285,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-27 ~ 2026-12-11",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -1644,7 +1644,7 @@
       "startDate": "2026-11-09",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-26T02:49:44Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T02:49:44Z",
       "status": "active"
     },
@@ -1690,7 +1690,7 @@
       "startDate": "2026-11-20",
       "publishedAt": "2026-11-27",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -1713,7 +1713,7 @@
       "startDate": "2026-11-26",
       "publishedAt": "2026-11-27",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -1736,7 +1736,7 @@
       "startDate": "2026-11-30",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -1759,8 +1759,31 @@
       "startDate": "2026-12-03",
       "publishedAt": "2026-12-03",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_kstartup_179975",
+      "title": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\" 참여자 모집",
+      "description": "재단법인 관악중소벤처진흥원 · 멘토링ㆍ컨설팅ㆍ교육",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-13",
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975",
+      "source": "K-Startup",
+      "sourceId": "kstartup",
+      "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+      "organizer": "재단법인 관악중소벤처진흥원",
+      "sourceCategory": "멘토링ㆍ컨설팅ㆍ교육",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-08",
+      "publishedAt": "2026-12-09",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -1783,7 +1806,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-19 ~ 2026-12-13",
       "firstSeenAt": "2026-10-19T13:07:59Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-19T13:07:59Z",
       "status": "active"
     },
@@ -1807,7 +1830,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-30 ~ 2026-12-13",
       "firstSeenAt": "2026-10-27T14:28:46Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-27T14:28:46Z",
       "status": "active"
     },
@@ -1831,7 +1854,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2026-12-13",
       "firstSeenAt": "2026-11-09T06:19:07Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-09T06:19:07Z",
       "status": "active"
     },
@@ -1855,7 +1878,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-09 ~ 2026-12-13",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -1879,7 +1902,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-24 ~ 2026-12-13",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -1903,7 +1926,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-13",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -1927,7 +1950,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-13",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -1951,7 +1974,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-27 ~ 2026-12-13",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -1999,7 +2022,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-03 ~ 2026-12-13",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
       "status": "active"
     },
@@ -2095,7 +2118,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-10-30 ~ 2026-12-13",
       "firstSeenAt": "2026-11-12T18:16:40Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-12T18:16:40Z",
       "status": "active"
     },
@@ -2383,7 +2406,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-11-27 ~ 2026-12-13",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
       "status": "active"
     },
@@ -2407,7 +2430,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-11-13 ~ 2026-12-13",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -2430,7 +2453,7 @@
       "startDate": "2026-11-16",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-19T21:29:36Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-19T21:29:36Z",
       "status": "active"
     },
@@ -2476,7 +2499,7 @@
       "startDate": "2026-11-30",
       "publishedAt": "2026-11-30",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -2499,7 +2522,7 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -2523,7 +2546,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2026-12-14",
       "firstSeenAt": "2026-11-16T09:36:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-16T09:36:03Z",
       "status": "active"
     },
@@ -2547,8 +2570,32 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-14",
       "firstSeenAt": "2026-11-24T15:51:04Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-24T15:51:04Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68354",
+      "title": "효사랑 가족하모니 노래자랑",
+      "description": "화성신문사 · 공모전",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-14",
+      "link": "https://thinkyou.co.kr/contest/68354/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "화성신문사",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-11-12",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-11-12 ~ 2026-12-14",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -2571,7 +2618,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-27 ~ 2026-12-14",
       "firstSeenAt": "2026-11-27T15:01:06Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T15:01:06Z",
       "status": "active"
     },
@@ -2595,7 +2642,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-14",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -2619,7 +2666,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-02 ~ 2026-12-14",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -2643,7 +2690,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-04 ~ 2026-12-14",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -2858,7 +2905,7 @@
       "startDate": "2026-12-03",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -2881,7 +2928,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -2905,7 +2952,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-25 ~ 2026-12-15",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -2929,7 +2976,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-15",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -2953,7 +3000,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-15",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -3150,6 +3197,30 @@
       "status": "active"
     },
     {
+      "id": "auto_wevity_112792",
+      "title": "[해외 사진 전시] 2027 태국 파야오 포토 비엔날레 참여 작가 모집 (후지필름 코리아 글로벌 사진 네트워크)",
+      "description": "후지필름 코리아 · 기타",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-15",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112792",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "후지필름 코리아",
+      "sourceCategory": "기타",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "audience": "일반인",
+      "applicationPeriod": "2026-12-09 ~ 2026-12-15",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
+      "status": "active"
+    },
+    {
       "id": "auto_kstartup_179825",
       "title": "소버린 AX 얼라이언스 참여 스타트업 모집",
       "description": "서울창조경제혁신센터 · 사업화",
@@ -3191,7 +3262,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -3214,7 +3285,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -3237,8 +3308,31 @@
       "startDate": "2026-12-05",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_kstartup_179974",
+      "title": "2026 GIPA 스마트테크 사업 성과공유회 개최",
+      "description": "고양산업진흥원 · 행사ㆍ네트워크",
+      "category": "activity",
+      "topics": [],
+      "deadline": "2026-12-16",
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179974",
+      "source": "K-Startup",
+      "sourceId": "kstartup",
+      "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+      "organizer": "고양산업진흥원",
+      "sourceCategory": "행사ㆍ네트워크",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "publishedAt": "2026-12-09",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -3261,7 +3355,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-25 ~ 2026-12-16",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -3285,7 +3379,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-07 ~ 2026-12-16",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -3356,7 +3450,7 @@
       "startDate": "2026-11-25",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -3379,7 +3473,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -3402,7 +3496,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -3426,7 +3520,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-18 ~ 2026-12-17",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -3476,6 +3570,30 @@
       "firstSeenAt": "2026-12-04T05:55:53Z",
       "lastSeenAt": "2026-12-05T04:19:11Z",
       "createdAt": "2026-12-04T05:55:53Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_wevity_112797",
+      "title": "[꼬박꼬밥] 꼬밥 서포터즈 모집",
+      "description": "비브리브 · 대외활동/서포터즈",
+      "category": "activity",
+      "topics": [],
+      "deadline": "2026-12-17",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112797",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "비브리브",
+      "sourceCategory": "대외활동/서포터즈",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "audience": "제한없음",
+      "applicationPeriod": "2026-12-09 ~ 2026-12-17",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -3566,7 +3684,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-04",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -3589,7 +3707,7 @@
       "startDate": "2026-11-30",
       "publishedAt": "2026-12-04",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -3612,8 +3730,31 @@
       "startDate": "2026-12-07",
       "publishedAt": "2026-12-08",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_kstartup_179978",
+      "title": "2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링",
+      "description": "(주)오픈놀 · 시설ㆍ공간ㆍ보육",
+      "category": "activity",
+      "topics": [],
+      "deadline": "2026-12-18",
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978",
+      "source": "K-Startup",
+      "sourceId": "kstartup",
+      "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+      "organizer": "(주)오픈놀",
+      "sourceCategory": "시설ㆍ공간ㆍ보육",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "publishedAt": "2026-12-09",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -3638,7 +3779,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-07 ~ 2026-12-18",
       "firstSeenAt": "2026-10-12T00:23:39Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-12T00:23:39Z",
       "status": "active"
     },
@@ -3662,7 +3803,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-09-07 ~ 2026-12-18",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -3686,7 +3827,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-28 ~ 2026-12-18",
       "firstSeenAt": "2026-10-30T08:36:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-30T08:36:20Z",
       "status": "active"
     },
@@ -3710,7 +3851,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-18 ~ 2026-12-18",
       "firstSeenAt": "2026-11-19T12:59:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-19T12:59:20Z",
       "status": "active"
     },
@@ -3734,7 +3875,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-26 ~ 2026-12-18",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -3758,7 +3899,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-19 ~ 2026-12-18",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -3782,7 +3923,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-03 ~ 2026-12-18",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -3950,7 +4091,7 @@
       "audience": "대학생, 청소년",
       "applicationPeriod": "2026-12-03 ~ 2026-12-18",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
       "status": "active"
     },
@@ -3973,7 +4114,7 @@
       "startDate": "2026-12-02",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -3997,7 +4138,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-07 ~ 2026-12-19",
       "firstSeenAt": "2026-11-12T01:32:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-12T01:32:03Z",
       "status": "active"
     },
@@ -4021,7 +4162,7 @@
       "audience": "대학생",
       "applicationPeriod": "2026-12-04 ~ 2026-12-19",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -4044,7 +4185,7 @@
       "startDate": "2026-11-23",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-11-19T21:29:36Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-19T21:29:36Z",
       "status": "active"
     },
@@ -4067,7 +4208,7 @@
       "startDate": "2026-12-01",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -4090,7 +4231,7 @@
       "startDate": "2026-12-02",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -4114,7 +4255,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-09 ~ 2026-12-20",
       "firstSeenAt": "2026-11-09T06:19:07Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-09T06:19:07Z",
       "status": "active"
     },
@@ -4138,7 +4279,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-20",
       "firstSeenAt": "2026-11-10T08:25:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-10T08:25:53Z",
       "status": "active"
     },
@@ -4162,7 +4303,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-09 ~ 2026-12-20",
       "firstSeenAt": "2026-11-12T01:32:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-12T01:32:03Z",
       "status": "active"
     },
@@ -4186,7 +4327,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-04-30 ~ 2026-12-20",
       "firstSeenAt": "2026-11-18T03:43:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-18T03:43:30Z",
       "status": "active"
     },
@@ -4210,7 +4351,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-19 ~ 2026-12-20",
       "firstSeenAt": "2026-11-19T12:59:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-19T12:59:20Z",
       "status": "active"
     },
@@ -4234,7 +4375,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-26 ~ 2026-12-20",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -4258,7 +4399,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-20",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -4282,8 +4423,104 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-02 ~ 2026-12-20",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68516",
+      "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+      "description": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원 · 공모전",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-20",
+      "link": "https://thinkyou.co.kr/contest/68516/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-07",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-07 ~ 2026-12-20",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68519",
+      "title": "2026 호서대학교 충남 신성장동력산업 혁신스타트업 러닝랩 참여기업 모집",
+      "description": "교육부, 충청남도, 한국연구재단, 충남앵커센터 · 공모전",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-20",
+      "link": "https://thinkyou.co.kr/contest/68519/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "교육부, 충청남도, 한국연구재단, 충남앵커센터",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-07",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-07 ~ 2026-12-20",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68526",
+      "title": "제85회 CRAMONG WINTER 디자인 공모전",
+      "description": "끄라몽 · 공모전",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-20",
+      "link": "https://thinkyou.co.kr/contest/68526/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "끄라몽",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-04",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-04 ~ 2026-12-20",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68528",
+      "title": "[내셔널지오그래픽 어패럴] 신학기 백팩 고등학생 숏폼 공모전",
+      "description": "더네이쳐홀딩스 · 공모전",
+      "category": "marketing",
+      "topics": [],
+      "deadline": "2026-12-20",
+      "link": "https://thinkyou.co.kr/contest/68528/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "더네이쳐홀딩스",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-07",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-07 ~ 2026-12-20",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -4498,8 +4735,32 @@
       "audience": "일반인, 대학생",
       "applicationPeriod": "2026-11-23 ~ 2026-12-20",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_wevity_112791",
+      "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+      "description": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원 / 호서대학교 앵커사업단, 호서대학교 창업중심대학사업단 · 취업/창업",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-20",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112791",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원 / 호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
+      "sourceCategory": "취업/창업",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-07",
+      "audience": "일반인, 대학생",
+      "applicationPeriod": "2026-12-07 ~ 2026-12-20",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -4521,7 +4782,7 @@
       "startDate": "2026-10-26",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-10-26T12:56:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-26T12:56:03Z",
       "status": "active"
     },
@@ -4567,7 +4828,7 @@
       "startDate": "2026-11-26",
       "publishedAt": "2026-11-27",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -4590,8 +4851,31 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_kstartup_179965",
+      "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
+      "description": "(주)오픈놀 · 시설ㆍ공간ㆍ보육",
+      "category": "startup",
+      "topics": [],
+      "deadline": "2026-12-21",
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
+      "source": "K-Startup",
+      "sourceId": "kstartup",
+      "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+      "organizer": "(주)오픈놀",
+      "sourceCategory": "시설ㆍ공간ㆍ보육",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-07",
+      "publishedAt": "2026-12-09",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -4613,7 +4897,7 @@
       "startDate": "2026-12-08",
       "publishedAt": "2026-12-08",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -4661,7 +4945,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-21",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
       "status": "active"
     },
@@ -4757,8 +5041,56 @@
       "audience": "일반인, 대학생",
       "applicationPeriod": "2026-12-01 ~ 2026-12-21",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_wevity_112793",
+      "title": "닥터오라클 인스타그램 서포터즈 1기 모집",
+      "description": "오라클코스메틱(주) · 대외활동/서포터즈",
+      "category": "activity",
+      "topics": [],
+      "deadline": "2026-12-21",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112793",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "오라클코스메틱(주)",
+      "sourceCategory": "대외활동/서포터즈",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "audience": "제한없음",
+      "applicationPeriod": "2026-12-09 ~ 2026-12-21",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_wevity_112802",
+      "title": "2차 사랑의 열매 공모사업 마음한켠 또토링 멘토 모집",
+      "description": "월곡청소년센터 · 기타",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-21",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112802",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "월곡청소년센터",
+      "sourceCategory": "기타",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-08",
+      "audience": "대학생, 청소년",
+      "applicationPeriod": "2026-12-08 ~ 2026-12-21",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -4780,7 +5112,7 @@
       "startDate": "2026-11-27",
       "publishedAt": "2026-12-04",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -4828,7 +5160,7 @@
       "audience": "일반인, 대학생, 기타",
       "applicationPeriod": "2026-12-07 ~ 2026-12-22",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -4851,7 +5183,7 @@
       "startDate": "2026-12-02",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -4874,7 +5206,7 @@
       "startDate": "2026-12-04",
       "publishedAt": "2026-12-03",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -4898,7 +5230,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-01 ~ 2026-12-23",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -5041,7 +5373,7 @@
       "startDate": "2026-12-03",
       "publishedAt": "2026-12-03",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -5065,7 +5397,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-01 ~ 2026-12-24",
       "firstSeenAt": "2026-10-21T11:44:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-21T11:44:53Z",
       "status": "active"
     },
@@ -5089,7 +5421,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2026-12-24",
       "firstSeenAt": "2026-11-19T12:59:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-19T12:59:20Z",
       "status": "active"
     },
@@ -5113,7 +5445,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-04 ~ 2026-12-24",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -5137,7 +5469,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-02 ~ 2026-12-24",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -5161,7 +5493,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-12-04 ~ 2026-12-24",
       "firstSeenAt": "2026-12-05T14:18:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-05T14:18:53Z",
       "status": "active"
     },
@@ -5185,7 +5517,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2026-12-25",
       "firstSeenAt": "2026-11-18T13:01:28Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-18T13:01:28Z",
       "status": "active"
     },
@@ -5209,7 +5541,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-09 ~ 2026-12-25",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -5257,7 +5589,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-12-07 ~ 2026-12-25",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -5280,7 +5612,7 @@
       "startDate": "2026-12-08",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -5304,7 +5636,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-02 ~ 2026-12-27",
       "firstSeenAt": "2026-11-04T09:21:16Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-04T09:21:16Z",
       "status": "active"
     },
@@ -5328,7 +5660,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-07 ~ 2026-12-27",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -5352,7 +5684,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-07 ~ 2026-12-27",
       "firstSeenAt": "2026-12-07T02:31:47Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T02:31:47Z",
       "status": "active"
     },
@@ -5378,6 +5710,30 @@
       "firstSeenAt": "2026-12-08T02:58:35Z",
       "lastSeenAt": "2026-12-09T00:46:01Z",
       "createdAt": "2026-12-08T02:58:35Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68521",
+      "title": "2026 대학생 쟈뎅 까페모리 말차 숏폼 공모전",
+      "description": "쟈뎅 · 공모전",
+      "category": "marketing",
+      "topics": [],
+      "deadline": "2026-12-27",
+      "link": "https://thinkyou.co.kr/contest/68521/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "쟈뎅",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-01",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-01 ~ 2026-12-27",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -5448,7 +5804,7 @@
       "audience": "일반인, 대학생",
       "applicationPeriod": "2026-12-04 ~ 2026-12-27",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
       "status": "active"
     },
@@ -5472,8 +5828,32 @@
       "audience": "대학생, 기타",
       "applicationPeriod": "2026-12-01 ~ 2026-12-27",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_wevity_112796",
+      "title": "2027 부산 시민의 종 타종행사 자원봉사자 모집",
+      "description": "부산광역시 / (사)부산축제조직위원회 · 봉사활동",
+      "category": "activity",
+      "topics": [],
+      "deadline": "2026-12-27",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112796",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "부산광역시 / (사)부산축제조직위원회",
+      "sourceCategory": "봉사활동",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-04",
+      "audience": "일반인, 대학생",
+      "applicationPeriod": "2026-12-04 ~ 2026-12-27",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -5495,7 +5875,7 @@
       "startDate": "2026-11-25",
       "publishedAt": "2026-11-25",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -5519,7 +5899,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-09-21 ~ 2026-12-28",
       "firstSeenAt": "2026-10-12T00:23:39Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-12T00:23:39Z",
       "status": "active"
     },
@@ -5543,7 +5923,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-03 ~ 2026-12-28",
       "firstSeenAt": "2026-11-03T07:55:28Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-03T07:55:28Z",
       "status": "active"
     },
@@ -5591,7 +5971,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-27 ~ 2026-12-28",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -5615,7 +5995,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-28",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -5639,7 +6019,7 @@
       "audience": "일반인, 대학생",
       "applicationPeriod": "2026-10-01 ~ 2026-12-28",
       "firstSeenAt": "2026-10-02T20:42:19Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-02T20:42:19Z",
       "status": "active"
     },
@@ -5663,7 +6043,7 @@
       "audience": "대학생, 기타",
       "applicationPeriod": "2026-12-03 ~ 2026-12-28",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -5687,8 +6067,32 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-02 ~ 2026-12-29",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68527",
+      "title": "‘코로나 피해 소상공인 특별채무조정 프로그램’ 명칭 공모전",
+      "description": "캠코(한국자산관리공사) · 공모전",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2026-12-29",
+      "link": "https://thinkyou.co.kr/contest/68527/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "캠코(한국자산관리공사)",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-09 ~ 2026-12-29",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -5711,7 +6115,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-12-02 ~ 2026-12-29",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -5759,7 +6163,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-18 ~ 2026-12-30",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -5807,7 +6211,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-08 ~ 2026-12-30",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -5831,7 +6235,7 @@
       "audience": "일반인",
       "applicationPeriod": "2026-10-14 ~ 2026-12-30",
       "firstSeenAt": "2026-10-23T07:28:52Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-23T07:28:52Z",
       "status": "active"
     },
@@ -5902,7 +6306,7 @@
       "startDate": "2026-09-01",
       "recruitmentStatus": "open",
       "firstSeenAt": "2026-10-11T17:01:15Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-11T17:01:15Z",
       "status": "active"
     },
@@ -5971,7 +6375,7 @@
       "startDate": "2026-11-20",
       "publishedAt": "2026-11-24",
       "firstSeenAt": "2026-11-24T04:46:09Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-24T04:46:09Z",
       "status": "active"
     },
@@ -6017,7 +6421,7 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-11-30",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -6040,7 +6444,7 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -6063,8 +6467,31 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-12-02",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_kstartup_179969",
+      "title": "2027년 서울창업성장센터 운영사업 입주기업 모집 공고",
+      "description": "키스트이노베이션 · 시설ㆍ공간ㆍ보육",
+      "category": "startup",
+      "topics": [],
+      "deadline": "2026-12-31",
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969",
+      "source": "K-Startup",
+      "sourceId": "kstartup",
+      "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+      "organizer": "키스트이노베이션",
+      "sourceCategory": "시설ㆍ공간ㆍ보육",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-07",
+      "publishedAt": "2026-12-09",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -6159,7 +6586,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-09-11 ~ 2026-12-31",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -6183,7 +6610,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-20 ~ 2026-12-31",
       "firstSeenAt": "2026-10-23T13:23:59Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-23T13:23:59Z",
       "status": "active"
     },
@@ -6207,7 +6634,7 @@
       "recruitmentStatus": "upcoming",
       "applicationPeriod": "2026-12-28 ~ 2026-12-31",
       "firstSeenAt": "2026-10-27T14:28:46Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-27T14:28:46Z",
       "status": "active"
     },
@@ -6231,7 +6658,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-01 ~ 2026-12-31",
       "firstSeenAt": "2026-11-01T09:13:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-01T09:13:26Z",
       "status": "active"
     },
@@ -6255,7 +6682,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-11-03T16:14:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-03T16:14:00Z",
       "status": "active"
     },
@@ -6279,7 +6706,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-11-23T07:41:15Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T07:41:15Z",
       "status": "active"
     },
@@ -6303,7 +6730,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2026-12-31",
       "firstSeenAt": "2026-11-23T07:41:15Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T07:41:15Z",
       "status": "active"
     },
@@ -6327,7 +6754,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-11-25T09:50:05Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-25T09:50:05Z",
       "status": "active"
     },
@@ -6351,7 +6778,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -6375,7 +6802,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-11-27T05:01:26Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T05:01:26Z",
       "status": "active"
     },
@@ -6399,7 +6826,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-25 ~ 2026-12-31",
       "firstSeenAt": "2026-11-27T15:01:06Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T15:01:06Z",
       "status": "active"
     },
@@ -6423,7 +6850,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -6447,7 +6874,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -6471,7 +6898,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-19 ~ 2026-12-31",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -6519,7 +6946,7 @@
       "recruitmentStatus": "upcoming",
       "applicationPeriod": "2026-12-14 ~ 2026-12-31",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -6543,7 +6970,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-09-01 ~ 2026-12-31",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -6567,7 +6994,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2026-12-31",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -6591,7 +7018,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-02 ~ 2026-12-31",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
       "status": "active"
     },
@@ -6615,7 +7042,7 @@
       "audience": "대학생",
       "applicationPeriod": "2026-12-28 ~ 2026-12-31",
       "firstSeenAt": "2026-11-02T18:19:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-02T18:19:03Z",
       "status": "active"
     },
@@ -6663,7 +7090,7 @@
       "audience": "일반인, 대학생",
       "applicationPeriod": "2026-10-20 ~ 2026-12-31",
       "firstSeenAt": "2026-10-20T19:14:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-20T19:14:10Z",
       "status": "active"
     },
@@ -7047,8 +7474,32 @@
       "audience": "일반인, 대학생, 청소년, 기타",
       "applicationPeriod": "2026-12-07 ~ 2026-12-31",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68523",
+      "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+      "description": "한국기술교육대학교 앵커사업단 · 공모전",
+      "category": "dev",
+      "topics": [],
+      "deadline": "2027-01-02",
+      "link": "https://thinkyou.co.kr/contest/68523/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "한국기술교육대학교 앵커사업단",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-08",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-08 ~ 2027-01-02",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -7071,8 +7522,32 @@
       "audience": "대학생, 청소년, 기타",
       "applicationPeriod": "2026-12-02 ~ 2027-01-02",
       "firstSeenAt": "2026-12-04T14:46:25Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T14:46:25Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_wevity_112805",
+      "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+      "description": "한국기술교육대학교 앵커사업단 · 기획/아이디어",
+      "category": "dev",
+      "topics": [],
+      "deadline": "2027-01-02",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112805",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "한국기술교육대학교 앵커사업단",
+      "sourceCategory": "기획/아이디어",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-08",
+      "audience": "대학생",
+      "applicationPeriod": "2026-12-08 ~ 2027-01-02",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -7094,7 +7569,7 @@
       "startDate": "2026-12-01",
       "publishedAt": "2026-11-30",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -7118,7 +7593,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-09-21 ~ 2027-01-04",
       "firstSeenAt": "2026-11-22T18:31:16Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-22T18:31:16Z",
       "status": "active"
     },
@@ -7142,7 +7617,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-25 ~ 2027-01-04",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -7166,7 +7641,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-02 ~ 2027-01-04",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -7262,7 +7737,7 @@
       "audience": "일반인, 대학생, 기타",
       "applicationPeriod": "2026-12-08 ~ 2027-01-04",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -7286,7 +7761,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-09 ~ 2027-01-05",
       "firstSeenAt": "2026-11-18T03:43:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-18T03:43:30Z",
       "status": "active"
     },
@@ -7310,7 +7785,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-20 ~ 2027-01-05",
       "firstSeenAt": "2026-11-24T15:51:04Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-24T15:51:04Z",
       "status": "active"
     },
@@ -7334,7 +7809,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-07 ~ 2027-01-05",
       "firstSeenAt": "2026-11-26T22:19:17Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T22:19:17Z",
       "status": "active"
     },
@@ -7406,7 +7881,7 @@
       "audience": "일반인, 대학생, 청소년, 기타",
       "applicationPeriod": "2026-12-07 ~ 2027-01-05",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -7454,7 +7929,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-09-22 ~ 2027-01-08",
       "firstSeenAt": "2026-11-22T18:31:16Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-22T18:31:16Z",
       "status": "active"
     },
@@ -7644,7 +8119,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-12-10 ~ 2027-01-10",
       "firstSeenAt": "2026-12-07T13:12:58Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-07T13:12:58Z",
       "status": "active"
     },
@@ -7668,7 +8143,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-27 ~ 2027-01-14",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -7716,7 +8191,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-10-01 ~ 2027-01-15",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -7740,7 +8215,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2027-01-15",
       "firstSeenAt": "2026-11-16T02:01:36Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-16T02:01:36Z",
       "status": "active"
     },
@@ -7764,7 +8239,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-17 ~ 2027-01-15",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -7788,7 +8263,7 @@
       "audience": "제한없음, 일반인, 대학생",
       "applicationPeriod": "2026-08-01 ~ 2027-01-15",
       "firstSeenAt": "2026-09-06T12:29:51Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-09-06T12:29:51Z",
       "status": "active"
     },
@@ -7860,7 +8335,7 @@
       "audience": "대학생",
       "applicationPeriod": "2026-12-08 ~ 2027-01-16",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -7884,7 +8359,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2027-01-17",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -7932,7 +8407,7 @@
       "recruitmentStatus": "upcoming",
       "applicationPeriod": "2027-01-06 ~ 2027-01-18",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -8004,7 +8479,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-16 ~ 2027-01-19",
       "firstSeenAt": "2026-11-27T15:01:06Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-27T15:01:06Z",
       "status": "active"
     },
@@ -8028,7 +8503,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-09 ~ 2027-01-22",
       "firstSeenAt": "2026-11-09T16:29:48Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-09T16:29:48Z",
       "status": "active"
     },
@@ -8076,8 +8551,32 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-23 ~ 2027-01-24",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
+      "status": "active"
+    },
+    {
+      "id": "auto_thinkyou_68530",
+      "title": "2027 WAKEONE the LAND ✦ NO - LIMIT ✦ (웨이크원 공개 오디션)",
+      "description": "웨이크원(WAKEONE) · 공모전",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2027-01-24",
+      "link": "https://thinkyou.co.kr/contest/68530/",
+      "source": "씽유",
+      "sourceId": "thinkyou",
+      "sourceUrl": "https://thinkyou.co.kr/contest/",
+      "organizer": "웨이크원(WAKEONE)",
+      "sourceCategory": "공모전",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-09",
+      "recruitmentStatus": "open",
+      "applicationPeriod": "2026-12-09 ~ 2027-01-24",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
       "status": "active"
     },
     {
@@ -8124,7 +8623,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-12-01 ~ 2027-01-26",
       "firstSeenAt": "2026-12-08T14:18:30Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T14:18:30Z",
       "status": "active"
     },
@@ -8148,7 +8647,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-05 ~ 2027-01-27",
       "firstSeenAt": "2026-11-30T03:25:12Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T03:25:12Z",
       "status": "active"
     },
@@ -8196,7 +8695,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-30 ~ 2027-01-30",
       "firstSeenAt": "2026-11-12T09:46:52Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-12T09:46:52Z",
       "status": "active"
     },
@@ -8267,7 +8766,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-06-01 ~ 2027-01-31",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -8291,7 +8790,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-01 ~ 2027-01-31",
       "firstSeenAt": "2026-10-12T00:23:39Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-12T00:23:39Z",
       "status": "active"
     },
@@ -8315,7 +8814,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-01 ~ 2027-01-31",
       "firstSeenAt": "2026-11-02T07:41:14Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-02T07:41:14Z",
       "status": "active"
     },
@@ -8339,7 +8838,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2027-01-31",
       "firstSeenAt": "2026-11-30T15:20:00Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-30T15:20:00Z",
       "status": "active"
     },
@@ -8363,7 +8862,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2027-01-31",
       "firstSeenAt": "2026-12-04T05:55:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-04T05:55:53Z",
       "status": "active"
     },
@@ -8387,7 +8886,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-06-01 ~ 2027-01-31",
       "firstSeenAt": "2026-10-02T20:42:19Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-02T20:42:19Z",
       "status": "active"
     },
@@ -8435,7 +8934,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2026-11-01 ~ 2027-01-31",
       "firstSeenAt": "2026-10-30T08:36:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-30T08:36:20Z",
       "status": "active"
     },
@@ -8579,7 +9078,7 @@
       "recruitmentStatus": "upcoming",
       "applicationPeriod": "2027-01-18 ~ 2027-02-03",
       "firstSeenAt": "2026-12-08T02:58:35Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-08T02:58:35Z",
       "status": "active"
     },
@@ -8651,7 +9150,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-08-15 ~ 2027-02-15",
       "firstSeenAt": "2026-10-13T09:24:12Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-13T09:24:12Z",
       "status": "active"
     },
@@ -8675,7 +9174,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2027-02-15",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -8747,7 +9246,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2027-02-26",
       "firstSeenAt": "2026-12-03T04:56:53Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-03T04:56:53Z",
       "status": "active"
     },
@@ -8795,7 +9294,7 @@
       "audience": "대학생, 기타",
       "applicationPeriod": "2027-02-22 ~ 2027-02-26",
       "firstSeenAt": "2026-10-25T16:13:21Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-10-25T16:13:21Z",
       "status": "active"
     },
@@ -8866,7 +9365,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-01 ~ 2027-02-28",
       "firstSeenAt": "2026-12-01T06:49:20Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-01T06:49:20Z",
       "status": "active"
     },
@@ -9038,6 +9537,30 @@
       "status": "active"
     },
     {
+      "id": "auto_wevity_112800",
+      "title": "제 8회 상하사진전",
+      "description": "상하농원(유) · 영상/UCC/사진",
+      "category": "contest",
+      "topics": [],
+      "deadline": "2027-03-31",
+      "link": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112800",
+      "source": "위비티",
+      "sourceId": "wevity",
+      "sourceUrl": "https://www.wevity.com/?c=find&s=1",
+      "organizer": "상하농원(유)",
+      "sourceCategory": "영상/UCC/사진",
+      "managedBy": "nextwave-crawler",
+      "authorUid": "crawler",
+      "authorName": "NextWave Bot",
+      "startDate": "2026-12-01",
+      "audience": "제한없음",
+      "applicationPeriod": "2026-12-01 ~ 2027-03-31",
+      "firstSeenAt": "2026-12-09T12:44:24Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
+      "createdAt": "2026-12-09T12:44:24Z",
+      "status": "active"
+    },
+    {
       "id": "auto_wevity_112749",
       "title": "제03회 문예지 시울 원고 공모전",
       "description": "문화출판 더하다 · 문학/글/시나리오",
@@ -9057,7 +9580,7 @@
       "audience": "제한없음",
       "applicationPeriod": "2027-01-01 ~ 2027-04-30",
       "firstSeenAt": "2026-12-06T20:27:46Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-06T20:27:46Z",
       "status": "active"
     },
@@ -9081,7 +9604,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-02 ~ 2027-05-01",
       "firstSeenAt": "2026-11-12T01:32:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-12T01:32:03Z",
       "status": "active"
     },
@@ -9129,7 +9652,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-11-30 ~ 2027-06-08",
       "firstSeenAt": "2026-11-23T20:10:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-23T20:10:10Z",
       "status": "active"
     },
@@ -9201,7 +9724,7 @@
       "recruitmentStatus": "upcoming",
       "applicationPeriod": "2027-01-01 ~ 2027-08-06",
       "firstSeenAt": "2026-11-26T12:23:10Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-11-26T12:23:10Z",
       "status": "active"
     },
@@ -9273,7 +9796,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-08 ~ 2027-12-30",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -9297,7 +9820,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-08 ~ 2027-12-30",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -9321,7 +9844,7 @@
       "recruitmentStatus": "open",
       "applicationPeriod": "2026-12-08 ~ 2027-12-30",
       "firstSeenAt": "2026-12-02T04:24:03Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-02T04:24:03Z",
       "status": "active"
     },
@@ -9369,7 +9892,7 @@
       "audience": "일반인, 대학생",
       "applicationPeriod": "2026-12-06 ~ 2027-12-31",
       "firstSeenAt": "2026-12-06T20:27:46Z",
-      "lastSeenAt": "2026-12-09T00:46:01Z",
+      "lastSeenAt": "2026-12-09T12:44:24Z",
       "createdAt": "2026-12-06T20:27:46Z",
       "status": "active"
     },
